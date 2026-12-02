@@ -5,14 +5,25 @@
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 </h1>
 
+<h2> Un poco sobre mi <img src = "https://media0.giphy.com/media/KDDpcKigbfFpnejZs6/giphy.gif?cid=ecf05e47oy6f4zjs8g1qoiystc56cu7r9tb8a1fe76e05oty&rid=giphy.gif" width = 100px></h2>
+
+<img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
+
+* 🔭 **Presente:** Desarrolladora Web Junior (DAW + SMR) preparando mi portafolio y un gestor de inventario en Java, Spring Boot, Angular, MySQL y Docker.
+* 
+* 🌱 **Experiencia y aprendizaje:** Trabajé en Artifact Consulting (FCT) desarrollando aplicaciones web y sigo reforzando backend con Java/Spring Boot, APIs REST y buenas prácticas.
+* 
+* 🤝 **Colaboración:** Abierta a oportunidades junior, proyectos en equipo y entornos donde seguir creciendo como desarrolladora.
+* 
+* 💬 **Pregúntame sobre:** Java, Spring Boot, SQL/MySQL, Angular y trabajo en equipo.
+* 
+* ⚡ **Dato curioso:** Me encanta hornear repostería casera (y los retos de dejarlo todo bien ordenado).
+
 <p>
   <strong>Desarrolladora Web Junior / Programadora Backend (Java)</strong> · Madrid, España.<br>
   Técnica Superior en Desarrollo de Aplicaciones Web (DAW) y Técnica en SMR, con base sólida en Java, Spring Boot, APIs REST, arquitectura MVC, bases de datos relacionales y Docker.
 </p>
 
-- 💼 **Experiencia reciente:** Desarrolladora Web Junior (FCT) en **Artifact Consulting** (mar. 2026 - jun. 2026) trabajando con Java, Spring Boot, Angular, MySQL, Apache Tomcat, Docker y Git.
-- 🛠️ **En desarrollo:** Mi gestor de inventario y mi portafolio personal, además de seguir profundizando en backend con Java/Spring Boot y frontend con Angular.
-- 🎯 **Objetivo:** Incorporarme a un equipo de desarrollo de software donde aportar compromiso, trabajo en equipo y aprendizaje continuo.
 
 - 📫 **Contacto y redes**
 <p>
