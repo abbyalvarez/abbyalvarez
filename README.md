@@ -7,7 +7,7 @@
         Técnica Superior en Desarrollo de Aplicaciones Web (DAW) y Técnica en SMR, con base en Java, Spring Boot, APIs REST, arquitectura MVC, bases de datos relacionales y Docker.
       </p>
       <ul>
-        <li>🔭 <strong>Presente:</strong> Construyendo mi portafolio y un gestor de inventario en Java, Spring Boot, Angular, MySQL y Docker.</li>
+        <li>🔭 <strong>Presente:</strong> Construyendo mi portafolio y un gestor de inventario en Java en tiempos libres, Spring Boot, Angular, MySQL y Docker.</li>
         <li>🌱 <strong>Experiencia:</strong> Prácticas (FCT) en <strong>Artifact Consulting</strong> (mar. 2026 - jun. 2026) con Java, Spring Boot, Angular, MySQL, Tomcat y Git.</li>
         <li>🤝 <strong>Buscando:</strong> Oportunidades junior y equipos donde seguir aprendiendo y aportando.</li>
         <li>⚡ <strong>Fuera del código:</strong> Repostería casera y dejarlo todo bien ordenado.</li>
